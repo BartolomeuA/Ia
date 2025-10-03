@@ -1,10 +1,13 @@
 {
+  "id": "chatbot-pwa", 
   "name": "ChatBot PWA Offline",
   "short_name": "ChatBotPWA",
+  "description": "Um chatbot simples que funciona offline como PWA.",
   "start_url": "index.html",
   "display": "standalone",
   "background_color": "#ffffff",
   "theme_color": "#4CAF50",
+  "orientation": "portrait",
   "icons": [
     {
       "src": "icon-192.png",
@@ -15,6 +18,20 @@
       "src": "icon-512.png",
       "sizes": "512x512",
       "type": "image/png"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "screenshot1.png",
+      "sizes": "540x720",
+      "type": "image/png",
+      "label": "Tela inicial do chatbot"
+    },
+    {
+      "src": "screenshot2.png",
+      "sizes": "540x720",
+      "type": "image/png",
+      "label": "Chat em funcionamento"
     }
   ]
 }
